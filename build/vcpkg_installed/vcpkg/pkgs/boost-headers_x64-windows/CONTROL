@@ -1,7 +1,0 @@
-Package: boost-headers
-Version: 1.90.0
-Depends: boost-cmake
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 4ffdc2fd3f7c153ab074b545358898db8efc337c9cf1a8c948440d13b6000275
-Description: Boost headers module

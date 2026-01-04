@@ -1,7 +1,0 @@
-Package: boost-container-hash
-Version: 1.90.0
-Depends: boost-cmake, boost-config, boost-describe, boost-headers, boost-mp11
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 70fa02270a61f0b9eb129ee038fe8cf15da85618201f5456a077755879feed7d
-Description: Boost container_hash module

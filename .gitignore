@@ -361,3 +361,10 @@ MigrationBackup/
 
 # Fody - auto-generated XML schema
 FodyWeavers.xsd
+
+# Specific build tools
+vcpkg_installed/
+build/
+vcpkg.json
+vcpkg-configuration.json
+CMakePresets.json

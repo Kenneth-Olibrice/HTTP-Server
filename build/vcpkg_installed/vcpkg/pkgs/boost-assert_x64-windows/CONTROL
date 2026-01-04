@@ -1,7 +1,0 @@
-Package: boost-assert
-Version: 1.90.0
-Depends: boost-cmake, boost-config, boost-headers
-Architecture: x64-windows
-Multi-Arch: same
-Abi: ff7b7cea88510e8966e9e34c9ac2535c49eafade6ae6e62ea68daa6278adf07a
-Description: Boost assert module

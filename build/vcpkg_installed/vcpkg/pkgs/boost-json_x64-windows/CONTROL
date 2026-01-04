@@ -1,7 +1,0 @@
-Package: boost-json
-Version: 1.90.0
-Depends: boost-assert, boost-cmake, boost-config, boost-container, boost-container-hash, boost-core, boost-describe, boost-endian, boost-headers, boost-mp11, boost-system, boost-throw-exception
-Architecture: x64-windows
-Multi-Arch: same
-Abi: 8763c8975da5267a96fb93d6106a46d779a3e6b152bf7a9e0929bcdb47b2a306
-Description: Boost json module

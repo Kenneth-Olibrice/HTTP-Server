@@ -1,7 +1,0 @@
-Package: boost-move
-Version: 1.90.0
-Depends: boost-cmake, boost-config, boost-headers
-Architecture: x64-windows
-Multi-Arch: same
-Abi: f180320bb38c018c1dc48a935118ddba677fac1c39630cf44b687f077c935c7a
-Description: Boost move module
