@@ -1,0 +1,7 @@
+Package: boost-describe
+Version: 1.90.0
+Depends: boost-cmake, boost-config, boost-headers, boost-mp11
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 209ec0dd5296ebd217f26780a4a955ab4e5065a0899bf585d95ce035d43108ba
+Description: Boost describe module

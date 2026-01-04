@@ -1,0 +1,3 @@
+C:/Users/kenne/source/repos/ServerProject/Server/build/CMakeFiles/Server.dir
+C:/Users/kenne/source/repos/ServerProject/Server/build/CMakeFiles/edit_cache.dir
+C:/Users/kenne/source/repos/ServerProject/Server/build/CMakeFiles/rebuild_cache.dir

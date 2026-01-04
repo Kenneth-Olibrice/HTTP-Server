@@ -1,0 +1,7 @@
+Package: boost-endian
+Version: 1.90.0
+Depends: boost-cmake, boost-config, boost-headers
+Architecture: x64-windows
+Multi-Arch: same
+Abi: 0a8467d4b1e07d74ecf653a8ce32047e65b5c20a0735fe93d2cce48c5ab54875
+Description: Boost endian module
